@@ -9,7 +9,7 @@ public partial class Player : CharacterBody3D
     public AnimationPlayer animationPlayer;
     private PlayerAnimationState animationState = PlayerAnimationState.Idle;
 
-    [Export] public bool IsSecondPlayer = false;
+    [Export] public bool IsFirstPlayer = true;
     public const float Speed = 3f;
 
     [Export] public Node3D HandSlot;
@@ -39,7 +39,7 @@ public partial class Player : CharacterBody3D
 
     public override void _Process(double delta)
     {
-        if (Input.IsActionJustPressed("interact"))
+        if ((IsFirstPlayer && Input.IsActionJustPressed(InputMap.P1Interact)) || (!IsFirstPlayer && Input.IsActionJustPressed(InputMap.P2Interact)))
         {
             if (_heldItem != null)
                 Drop();
@@ -57,7 +57,9 @@ public partial class Player : CharacterBody3D
             velocity += GetGravity() * (float)delta;
         }
 
-        Vector2 inputDir = IsSecondPlayer ? Input.GetVector("left", "right", "up", "down") : Input.GetVector("ui_left", "ui_right", "ui_up", "ui_down");
+        Vector2 inputDir = IsFirstPlayer
+            ? Input.GetVector(InputMap.P1Left, InputMap.P1Right, InputMap.P1Up, InputMap.P1Down)
+            : Input.GetVector(InputMap.P2Left, InputMap.P2Right, InputMap.P2Up, InputMap.P2Down);
         Vector3 direction = new Vector3(inputDir.X, 0, inputDir.Y).Normalized();
         if (direction != Vector3.Zero)
         {

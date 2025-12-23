@@ -6,7 +6,7 @@
 size = Vector3(1, 0.6, 1)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_hhi18"]
-size = Vector3(1.3000001, 0.6, 1.3000001)
+size = Vector3(1.4, 0.6, 1.5)
 
 [node name="Stove" type="StaticBody3D"]
 
@@ -23,5 +23,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7, 0)
 collision_layer = 4
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0.15000004)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3, 0.050000034)
 shape = SubResource("BoxShape3D_hhi18")
