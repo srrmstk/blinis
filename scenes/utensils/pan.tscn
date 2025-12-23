@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://bonhn140ilyds"]
+
+[ext_resource type="PackedScene" uid="uid://hrgsgitofr6d" path="res://assets/pan_B.gltf" id="1_5arrb"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_5arrb"]
+height = 0.17817383
+radius = 0.25390625
+
+[node name="Pan" type="RigidBody3D"]
+collision_layer = 4
+
+[node name="pan_B2" parent="." instance=ExtResource("1_5arrb")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06724527, 0)
+shape = SubResource("CylinderShape3D_5arrb")

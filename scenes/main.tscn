@@ -1,0 +1,57 @@
+[gd_scene load_steps=5 format=3 uid="uid://kispix1yw4ff"]
+
+[ext_resource type="PackedScene" uid="uid://cmvjrc4hgfdlb" path="res://scenes/player.tscn" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://c180e8g2x0n5t" path="res://scenes/furniture/stove.tscn" id="2_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://bonhn140ilyds" path="res://scenes/utensils/pan.tscn" id="3_sugp2"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sugp2"]
+albedo_color = Color(0.44334686, 0.74721986, 0.04336735, 1)
+metallic = 1.0
+
+[node name="Main" type="Node3D"]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.8660254, -0.43301278, 0.24999999, 0.25000006, 0.058012664, 0.96650636, -0.43301275, 0.899519, 0.058012754, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.7071068, 0, -0.7071068, 0.70710677, 0, 5.2000003, 4.2)
+
+[node name="Floor" type="CSGBox3D" parent="."]
+use_collision = true
+size = Vector3(18.1, 0.001, 26.6)
+material = SubResource("StandardMaterial3D_sugp2")
+metadata/_edit_lock_ = true
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -2.9)
+use_collision = true
+size = Vector3(10, 1, 0.3)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 2.9)
+use_collision = true
+size = Vector3(10, 1, 0.3)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="."]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -5, 0.5, 0)
+use_collision = true
+size = Vector3(6.1, 1, 0.3)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="."]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 4.9000006, 0.5, 0)
+use_collision = true
+size = Vector3(6.1, 1, 0.3)
+
+[node name="Player" parent="." instance=ExtResource("1_o5qli")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 2.2, -0.4)
+
+[node name="Player2" parent="." instance=ExtResource("1_o5qli")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2000003, 2.2, -0.4)
+IsSecondPlayer = true
+
+[node name="Stove" parent="." instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, 0, -1.9)
+
+[node name="Pan" parent="." instance=ExtResource("3_sugp2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0521877, 1.4004987, -0.86246824)

@@ -1,0 +1,1020 @@
+[gd_scene load_steps=31 format=4 uid="uid://cmvjrc4hgfdlb"]
+
+[ext_resource type="Script" uid="uid://cmgv1gi3o2att" path="res://scripts/player/Player.cs" id="1_3vyb7"]
+[ext_resource type="Texture2D" uid="uid://xkpl2qq7t3fu" path="res://assets/prototype/Textures/colormap.png" id="2_g2els"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7h4er"]
+resource_name = "colormap"
+cull_mode = 2
+albedo_texture = ExtResource("2_g2els")
+texture_filter = 2
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_37rma"]
+_surfaces = [{
+"aabb": AABB(-0.075, -0.375, -0.075, 0.15, 0.45, 0.15),
+"format": 34896613377,
+"index_count": 72,
+"index_data": PackedByteArray("BgACAAAAAAABAAYACgAGAAEAAgAGAAoAAQALAAoACwABAAAACgALAAcABwALAAAABwAMAAoAAgAKAAwAAwAMAAcAAgAMAAMADQAHAAAABwANAAMABAAAAAIADQAAAAQAAgAFAAQABQACAAMABAAIAA0ACAAEAAUAAwANAAgABQAJAAgACAAJAAMAAwAJAAUA"),
+"lods": [0.042345338, PackedByteArray("BgACAAAAAAABAAYABAAAAAIABgABAAcABwABAAAACAAAAAQACAAHAAAAAgAFAAQACAAEAAUAAgAGAAMABwADAAYABQACAAMABwAIAAMABQAJAAgACAAJAAMAAwAJAAUA"), 0.41180936, PackedByteArray("AAABAAIAAwACAAEABAABAAAAAQAEAAMABAAAAAIABQACAAMAAgAFAAQABAAFAAMA")],
+"name": "colormap",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 14,
+"vertex_data": PackedByteArray("AAAAAP//AAAAAFTV//8AAP//AAD//wAA//9/830lAAAAAAAAAAAAAP//AAAAAAAA//9U1f//AAAAAP///38AAAAAVNUAAAAA//9U1QAAAAD//3/zgdoAAAAAf/OB2gAA//////9/AAAAAH/zfSUAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_1cy7t"]
+resource_name = "figurine_leg-left"
+_surfaces = [{
+"aabb": AABB(-0.075, -0.375, -0.075, 0.15, 0.45, 0.15),
+"attribute_data": PackedByteArray("/7fMrP+3zKz/t8ys/7eymv+3zKz/t8ys/7fMrP+3zKz/t8ys/7fMrP+3zKz/t8ys/7fMrP+3zKz/t8ys/7eymv+3zKz/tzKT/7fMrP+3zKz/t8ys/7cyk/+3zKz/t8ys/7eymv+3spr/tzKT/7eymv+3spr/t8ys/7fMrP+3spr/tzKT/7eymv+3spr/tzKT/7cyk/+3spr/t8ys/7fMrP+3spr/t7Ka"),
+"format": 34896613399,
+"index_count": 72,
+"index_data": PackedByteArray("EAACAAAAAAABABAAEgAEAAUABQATABIABgAHAAgACAAJAAYACgAUABgAGAAMAAoAGAAVAAwAFQAZAAwAGQALAAwADwAWAA0ADQAOAA8ADgAaAA8ADgAbABoADgAXABsAHAAdAB4AHgAfABwAEQAgACEAIQAiABEAAwAjACQAJAAlAAMAJgAnACgAKAApACYA"),
+"lods": [0.042345338, PackedByteArray("EAACAAAAAAABABAAEAABABEAEQADABAAEQASAAMAEgATAAMABQATABIAEgAEAAUABgAHAAgACAAJAAYAFAAMAAoAFAAVAAwAFQALAAwADwAWAA0ADQAOAA8ADgAXAA8A"), 0.41180936, PackedByteArray("AAABAAIAAwACAAEAAQAEAAMABAAFAAMABgAHAAgACAAJAAYACgALAAwADQAOAA8A")],
+"material": SubResource("StandardMaterial3D_7h4er"),
+"name": "colormap",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 42,
+"vertex_data": PackedByteArray("AAAAAP//AIAAAFTV////h///AAD//wCA//9/830l//8AAAAAAAD/////AAAAAP////8AAP///7///wAAAAD/vwAAAAAAAP+/AAAAAP///78AAAAAAAD/vwAAVNX///+/AAAAAP///7///wAAAAD/v///AAD///+///9/830l/7///1TV////hwAA////f/+/AABU1QAA/////1TVAAD//wAAVNUAAP+/AAD///9//7///1TVAAD/v///VNX///+/AAB/830l/78AAH/zgdr/v///////f/+///9/84Ha/7///3/zgdr/n///VNX///+HAABU1f///4cAAH/zgdr/n///////f/+///9/84Ha/58AAH/zgdr/n///////f///AAD///9///8AAH/zfSX//wAAVNUAAP////9U1QAA/////3/zfSX//wAAf/N9Jf///3///////3//f////3+B2v9/////f///AAD/fwAA/38AAP9/AAD/f/9/////f////3////9/AAD/fwAA/38AAP///3////9//3+F9P9/hfT/f////3////9/AAD/fwAA/3////9/////fwAA/38AAP///3////9/////f////3////9/////f////3//f/+//3//v/9/gdr/f4X0/3+F9P9/gdr/f4Ha")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_37rma")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_a3rng"]
+_surfaces = [{
+"aabb": AABB(-0.075, -0.45000002, -0.075, 0.15, 0.45000002, 0.15),
+"format": 34896613377,
+"index_count": 72,
+"index_data": PackedByteArray("AAAGAAoACwAKAAYACgACAAAABgADAAsABQADAAYABgAAAAUACwADAAUABAAFAAAABQAEAAsAAAACAAQABwAKAAsACgAHAAIACwAMAAcABAAMAAsABwANAAIACAAEAAIABwAMAAkABAAJAAwACQANAAcABAAIAAkADQABAAIAAgABAAgAAQANAAkACQAIAAEA"),
+"lods": [0.040830944, PackedByteArray("BgACAAAABgAAAAUABAAFAAAAAAACAAQABQADAAYABQAEAAMABgAHAAIABwAGAAMACAAEAAIABwABAAIAAgABAAgAAwAJAAcACQABAAcABAAJAAMACQAIAAEABAAIAAkA"), 0.41180965, PackedByteArray("AAABAAIAAQAAAAMAAgABAAQAAAACAAQAAwAEAAEABAAFAAAABQADAAAABQAEAAMA")],
+"name": "colormap",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 14,
+"vertex_data": PackedByteArray("AAAAAAAAAAAAAFTV//8AAAAAAAD//wAA//9U1QAAAAD//wAA//8AAP//AAAAAAAAAABU1QAAAAAAAP///38AAP//VNX//wAA//9/84HaAAAAAH/zfSUAAP//f/N9JQAA//////9/AAAAAH/zgdoAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_4dqur"]
+resource_name = "figurine_leg-right"
+_surfaces = [{
+"aabb": AABB(-0.075, -0.45000002, -0.075, 0.15, 0.45000002, 0.15),
+"attribute_data": PackedByteArray("/7fMrP+3zKz/t8ys/7fMrP+3zKz/t8ys/7fMrP+3zKz/t8ys/7fMrP+3zKz/t8ys/7fMrP+3zKz/t8ys/7fMrP+3zKz/tzKT/7fMrP+3MpP/t8ys/7fMrP+3zKz/t8ys/7fMrP+3zKz/t8ys/7fMrP+3x5X/t8ys/7fMrP+3x5X/t8ys/7fMrP+3zKz/t8ys/7fMrP+3x5X/tzKT/7fMrP+3zKz/t8ys"),
+"format": 34896613399,
+"index_count": 72,
+"index_data": PackedByteArray("AAAQABgAGAACAAAAGAARAAIAEQAZAAIAGQABAAIAFQAGABoAGgAbABUAEwAcABIAEgAdABMAFAAFAAMAAwAEABQAHgALAAkACQAKAB4ACgAfAB4ACgAWAB8ACgAXABYADAANAA4ADgAPAAwAIAAhACIAIgAjACAAJAAlACYAJgAnACQAKAAHAAgACAApACgA"),
+"lods": [0.040830944, PackedByteArray("EAACAAAAEAARAAIAEQABAAIAEgAEABMAEgAUAAQAAwAEABQAFAAFAAMABgASABMAEwAVAAYACAAGABUAFQAHAAgACQAKAAsACgAWAAsACgAXABYADAANAA4ADgAPAAwA"), 0.41180965, PackedByteArray("AAABAAIAAwAEAAUABgAFAAQABAAHAAYACAAGAAcACQAKAAsADAANAA4ADgAPAAwA")],
+"material": SubResource("StandardMaterial3D_7h4er"),
+"name": "colormap",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 42,
+"vertex_data": PackedByteArray("AAAAAAAA/78AAFTV////vwAAAAD///+/AAAAAP//AIAAAFTV////h///AAD//wCA//9U1QAA//8AAAAAAAD/////AAAAAP////8AAAAA/7///wAA////v///VNUAAP+///8AAP///7///wAAAAD/vwAAAAAAAP+/AAAAAP///78AAFTVAAD/vwAA////f/+///9/84Ha/58AAP///3//v///VNX///+HAABU1QAA/////3/zgdr/v///VNX///+/AAB/830l/78AAH/zgdr/v///f/N9Jf//AAB/830l/////////3//vwAAf/OB2v+f//9/830l/7///////3//v///f/OB2v+f//9U1f///4cAAFTV////hwAAf/OB2v+f//9/830l/////////3///wAA////f///AAB/830l//8AAFTVAAD/////VNUAAP///3////9/////f////3///////3//f////3+F9P9/////f////38AAP9/AAD/fwAAAAD/fwAA/38AAP9/AAD/f/9/////f///////f////3////9//3+F9P9/AAD/fwAA/3////9/////f4Ha/3+B2v///3////9//38AAP9/AAD///9/////f////3////9//3+B2v9//7//f/+//3+B2v9/hfT/f4X0")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_a3rng")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_t2rv4"]
+_surfaces = [{
+"aabb": AABB(-0.22500001, -0.075, -0.075, 0.45000002, 0.45, 0.15),
+"format": 34896613377,
+"index_count": 120,
+"index_data": PackedByteArray("AAABAAIAAgADAAAAAQAAAAYAAgABAAQABAABAAYABAAFAAIAAwACAAUADAAEAAYABAAMAA0ADQAFAAQABgAOAAwADQAMAA4AAAAIAAYACAAAAAMADgAPAA0AAwALAAgADgAGAAcABwAPAA4ACAAJAAYACQAIAAsABwAGAAkACwAKAAkACgALAAMACQAKAAcABwAKAAMABQAHAAMADQAQAAUADQAPABEAEQAQAA0ABwARAA8AEAASAAUAEgAQABEABwAFABMAEgATAAUAEwAUAAcAFAATABIABwAVABEABwAUABUAEQAVABIAEgAVABQA"),
+"lods": [0.18551289, PackedByteArray("AAABAAIAAgADAAAAAgABAAQABAAFAAIAAwACAAUABAABAAYAAQAAAAYABQAEAAcABAAGAAcABQAHAAMAAAAIAAYACAAAAAMABwAGAAkACAAJAAYACQAKAAcABwAKAAMACQAIAAsACwAKAAkAAwALAAgACgALAAMA")],
+"name": "colormap",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 22,
+"vertex_data": PackedByteArray("/////wAAAAD//1VVAAAAAP//VVX//wAA////////AACqqlVVAAAAAKqqVVX//wAAVVVVVQAAAABVVVVV//8AAAAA//8AAAAAAABVVQAAAAAAAFVV//8AAAAA/////wAAqqqqKgAAAACqqn8MfSUAAFVVqioAAAAAVVV/DH0lAACqqgAA/38AAFVVAAD/fwAAqqp/DIHaAACqqqoq//8AAFVVqir//wAAVVV/DIHaAAA=")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_y4j2k"]
+resource_name = "figurine_torso"
+_surfaces = [{
+"aabb": AABB(-0.22500001, -0.075, -0.075, 0.45000002, 0.45, 0.15),
+"attribute_data": PackedByteArray("/7cyk/+3raf/t62n/7cyk/+3MpP/tzKT/7cyk/+3MpP/tzKT/7etp/+3raf/tzKT/7etp/+3raf/t62n/7etp/+3MpP/t62n/7etp/+3MpP/t62n/7cyk/+3MpP/t62n/7etp/+3raf/t62n/7etp/+3raf/t62n/7etp/+3raf/t8ys/7fMrP+3zKz/t8ys/7fMrP+3zKz/t8ys/7fMrP+3zKz/t8ys/7fMrP+3zKz/t8ys/7fMrP+3zKz/t8ys/7fMrP+3zKz/t62n/7fMrP+3zKz/t62n/7fMrP+3zKz/t8ys/7fMrP+3raf/t62n/7fMrP+3zKz/t8ys/7fMrP+3zKz/t8ys"),
+"format": 34896613399,
+"index_count": 120,
+"index_data": PackedByteArray("AAABAAIAAgADAAAABAAFAAYABgAHAAQACAAJAAoACwAIAAoADAALAAoADQAMAAoAIAANAAoACgAhACAAFAAVABYAFgAXABQAGAAZABoAGgAbABgAHAAdAB4AHgAfABwAIgAjACQAJAAlACIAJgAnACgAKAApACYAKgArACwALAAtACoALgAvADAAMAAxAC4AMgAzADQANAA1ADIANAA2ADUANgA3ADUANwA4ADUAOQA6ADsAOwA8ADkAOwA9ADwAOwA+AD0AOwA/AD4AEAARAA8ADwAOABAADgAPAEAAQABBAA4ADgASABAAEgATABAA"),
+"lods": [0.18551289, PackedByteArray("AAABAAIAAgADAAAABAAFAAYABgAHAAQACAAJAAoACwAIAAoADAALAAoADQAMAAoADQAKAA4ADwANAA4ADwAOABAAEAARAA8ADgASABAAEgATABAAFAAVABYAFgAXABQAGAAZABoAGgAbABgAHAAdAB4AHgAfABwA")],
+"material": SubResource("StandardMaterial3D_7h4er"),
+"name": "colormap",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 66,
+"vertex_data": PackedByteArray("/////wAA/7///1VVAAD/v///VVX///+//////////78AAP//AAD///////8AAP////////////8AAP///////wAA//8AAP//AABVVQAA//9VVVVVAAD///////8AAP////9VVQAA//+qqlVVAAD//1VVVVX//wCAqqpVVf//AID///////8AgP//VVX//wCAAABVVf//AIAAAP////8AgAAAVVUAAP+/AAD//wAA/78AAP//////vwAAVVX///+/VVVVVf///79VVVVVAAD/vwAAVVUAAP+/AABVVf///7///1VV////v///VVUAAP+/qqpVVQAA/7+qqlVV////v6qqqioAAP//VVWqKgAA//9VVaoqAAD//1VVfwx9Jf//qqp/DH0l//+qqqoqAAD//1VVAAD/f///qqoAAP9///+qqn8MfSX//1VVfwx9Jf//qqp/DIHa/5+qqgAA/3//v1VVAAD/f/+/VVV/DIHa/5+qqn8Mgdr/n1VVfwyB2v+fVVWqKv///4eqqqoq////h6qqVVUAAP+/qqqqKgAA/7+qqn8MfSX/v6qqVVX///+/qqoAAP9//7+qqn8Mgdr/v6qqqir///+/VVWqKgAA/79VVVVVAAD/v1VVVVX///+/VVV/DH0l/79VVQAA/3//v1VVfwyB2v+/VVWqKv///7+qqqoq////h1VVqir///+H/38AAP9/AAD/fwAA/38AAP9//7//f/+//3//v/9//7//f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f///AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/395i///eYv//3mL//98pf//fKX//3mL////f/8//3//P3yl//98pf//AAD/fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/3//fwAA/38AAP9/AAD/fwAA/38AAP9/AAD/fwAA/3////9/////f////3////9/////f////3///wAA/38AAP9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_t2rv4")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_uct4f"]
+_surfaces = [{
+"aabb": AABB(-0.075, -0.375, -0.075, 0.15, 0.45, 0.15),
+"format": 34896613377,
+"index_count": 72,
+"index_data": PackedByteArray("CAAKAAYAAwAGAAoACwAKAAgAAwAKAAsABgAMAAgABwAMAAYABgAJAAcAAwAJAAYADAAHAAEAAQAHAAkACAAMAAEACQADAAEADQAIAAEACAANAAsABAABAAMADQABAAQAAwAFAAQABQADAAsABAACAA0ACwANAAIABAAFAAAACwAAAAUAAAACAAQAAgAAAAsA"),
+"lods": [0.039375715, PackedByteArray("BgAHAAgABgAJAAcACAAHAAEAAQAHAAkAAgAIAAEAAwAJAAYACQADAAEAAAAGAAgACAACAAAAAwAGAAAAAgABAAQABAABAAMAAAACAAQAAwAFAAQABAAFAAAABQADAAAA"), 0.41583547, PackedByteArray("AAABAAIAAAADAAEAAgABAAQAAAACAAQABAABAAMABQADAAAAAwAFAAQABAAFAAAA")],
+"name": "colormap",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 14,
+"vertex_data": PackedByteArray("//9U1QAAAAAAAAAA//8AAAAAVNUAAAAA//8AAP//AAAAAAAAAAAAAP//AAAAAAAA//9/84HaAAAAAFTV//8AAAAA////fwAA//9U1f//AAD//////38AAP//f/N9JQAAAAB/84HaAAAAAH/zfSUAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_474o0"]
+resource_name = "figurine_arm-left"
+_surfaces = [{
+"aabb": AABB(-0.075, -0.375, -0.075, 0.15, 0.45, 0.15),
+"attribute_data": PackedByteArray("/7fMrP+3zKz/t8ys/7fMrP+3zKz/t8ys/7fMrP+3zKz/t8ys/7fMrP+3zKz/t8ys/7fMrP+3zKz/t8ys/7fMrP+3spr/t8ys/7cyk/+3zKz/t7Ka/7fMrP+3MpP/t8ys/7cyk/+3spr/t7Ka/7eymv+3zKz/t8ys/7eymv+3spr/t8ys/7fMrP+3spr/tzKT/7eymv+3MpP/tzKT/7eymv+3spr/t7Ka"),
+"format": 34896613399,
+"index_count": 72,
+"index_data": PackedByteArray("EgAYABAAEAAZABIABAAFAAAAAAACAAQAGgATABEAEQAbABoAHAAdAB4AHgAfABwAIAADAAEAAQAhACAAIgAIAAYABgAHACIABwAjACIABwAUACMABwAVABQAJAAlACYAJgAnACQACQAKAAsACwAMAAkADwANACgAKAAOAA8AKAAWAA4AFgApAA4AKQAXAA4A"),
+"lods": [0.039375715, PackedByteArray("EAARABIAEAATABEAAQARABMAEwADAAEAAAAQABIAEgACAAAAAAACAAQABAAFAAAABgAHAAgABwAUAAgABwAVABQACQAKAAsACwAMAAkADQAOAA8ADQAWAA4AFgAXAA4A"), 0.41583547, PackedByteArray("AAABAAIAAAADAAEAAAACAAQABAAFAAAABgAHAAgACQAKAAsACwAMAAkADQAOAA8A")],
+"material": SubResource("StandardMaterial3D_7h4er"),
+"name": "colormap",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 42,
+"vertex_data": PackedByteArray("//9U1QAA//8AAAAA//8AgAAAVNUAAP////8AAP//AIAAAAAAAAD/////AAAAAP////8AAAAA/7///wAA////v///VNUAAP+///8AAP///7///wAAAAD/vwAAAAAAAP+/AAAAAP///78AAFTVAAD/vwAAAAD///+/AAAAAAAA/7///3/zgdr/nwAAVNX///+HAAD///9//7///1TV////h///f/OB2v+///9U1f///78AAP///3//vwAAVNX///+///////9//78AAH/zgdr/n///f/OB2v+fAAB/84Ha/58AAFTVAAD/////VNUAAP////9/830l//8AAH/zfSX/////VNX///+HAABU1f///4f//3/zfSX/v///////f/+///9/830l/////////3///wAA////f///AAB/830l//8AAH/zfSX/vwAAf/OB2v+//3+F9P9/////f4X0/3////9/////f////38AAP9/AAD/fwAAAAD/fwAA/38AAP9/AAD/f/9/////f////3///////3////9/////f////3//fwAA/38AAP9/////f///////f////3////9/////f/9/hfT/f4X0/3+B2v9/gdr///9/////f/9/AAD/fwAA/3+B2v9//7//f/+//3+B2v9/////f///")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_uct4f")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_lu610"]
+_surfaces = [{
+"aabb": AABB(-0.075, -0.375, -0.075, 0.15, 0.45, 0.15),
+"format": 34896613377,
+"index_count": 72,
+"index_data": PackedByteArray("BQACAAoAAgAFAAQACgACAAAABAAAAAIABAAFAAsACgALAAUAAQAAAAQAAAABAAoACwADAAQABAADAAEABwALAAoACwAHAAMACgAMAAcAAQAMAAoABwANAAMABgABAAMABwAMAAkAAQAJAAwACQANAAcAAQAGAAkADQAIAAMAAwAIAAYACAANAAkACQAGAAgA"),
+"lods": [0.04083095, PackedByteArray("AAABAAIAAQAAAAQABAAAAAIAAgAFAAQABAADAAEABQADAAQABgABAAMABwAFAAIABQAHAAMAAwAIAAYABwAIAAMAAQAGAAkAAQAJAAIACQAGAAgAAgAJAAcACQAIAAcA"), 0.41583544, PackedByteArray("AAABAAIAAgABAAMAAQAAAAQABAAAAAIABAADAAEAAgADAAUABQADAAQAAgAFAAQA")],
+"name": "colormap",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 14,
+"vertex_data": PackedByteArray("//8AAAAAAAD//wAA//8AAP//VNUAAAAAAAAAAP//AAAAAAAAAAAAAAAAVNUAAAAA//9U1f//AAAAAP///38AAAAAVNX//wAA//9/84HaAAD//3/zfSUAAAAAf/N9JQAA//////9/AAAAAH/zgdoAAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_41700"]
+resource_name = "figurine_arm-right"
+_surfaces = [{
+"aabb": AABB(-0.075, -0.375, -0.075, 0.15, 0.45, 0.15),
+"attribute_data": PackedByteArray("/7fMrP+3zKz/t8ys/7fMrP+3zKz/t8ys/7fMrP+3zKz/t8ys/7fMrP+3zKz/t8ys/7fMrP+3zKz/t8ys/7fMrP+3spr/t8ys/7cyk/+3zKz/tzKT/7eymv+3zKz/t8ys/7eymv+3spr/t7Ka/7cyk/+3spr/t7Ka/7fMrP+3zKz/t7Ka/7cyk/+3spr/tzKT/7cyk/+3spr/t7Ka/7fMrP+3zKz/t7Ka"),
+"format": 34896613399,
+"index_count": 72,
+"index_data": PackedByteArray("CQAIABgAGAAZAAkAGgACAAAAAAABABoAAQAbABoAAQAQABsAAQARABAABQADABwAHAAEAAUAHAASAAQAEgAdAAQAHQATAAQABgAHAB4AHgAfAAYAIAAhABQAFAAiACAAIwAkABUAFQAlACMADAANAA4ADgAPAAwAFwALAAoACgAWABcAJgAnACgAKAApACYA"),
+"lods": [0.04083095, PackedByteArray("AAABAAIAAQAQAAIAAQARABAAAwAEAAUAAwASAAQAEgATAAQABgAHAAgACAAJAAYAFAAJAAgACAAVABQAFQAWABQAFQAXABYACgAWABcAFwALAAoADAANAA4ADgAPAAwA"), 0.41583544, PackedByteArray("AAABAAIAAwAEAAUABgAHAAgACAAJAAYACAAKAAkACAALAAoADAANAA4ADgAPAAwA")],
+"material": SubResource("StandardMaterial3D_7h4er"),
+"name": "colormap",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 42,
+"vertex_data": PackedByteArray("//8AAAAA/7///wAA////v///VNUAAP+/AABU1QAA/78AAAAA////vwAAAAAAAP+/AAAAAAAA/////wAAAAD/////VNUAAP//AABU1QAA//8AAAAA//8AgP//AAD//wCA//8AAP///7///wAAAAD/vwAAAAAAAP+/AAAAAP///7///3/zgdr/v///VNX///+/AAD///9//78AAFTV////vwAA////f/////9/84Ha/58AAFTV////h///VNX///+H//9/830l//8AAH/zfSX/////f/N9Jf+///////9//78AAH/zfSX/vwAAf/OB2v+///9U1QAA//8AAFTVAAD/////f/N9Jf////////9///8AAH/zfSX//wAA////f/+///////9//78AAH/zgdr/n///f/OB2v+f//9U1f///4cAAFTV////hwAAf/OB2v+f/38AAP9/AAD/fwAA/3////9/////f////3////9/////f4X0/3+F9P9/////f///AAD/fwAA/38AAP9/AAD/f/9/AAD/fwAA/3////9/////f/+/////f////3////9//3+B2v9/gdr/fwAA/38AAP9/////f////3+F9P9/hfT/f4Ha/3//v/9/gdr///9/////f////3////9/////f////3////9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_lu610")
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_8ckh8"]
+_surfaces = [{
+"aabb": AABB(-0.15, 0, -0.15, 0.3, 0.3, 0.3),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAwACAAEAAQAEAAMABAABAAAAAgADAAUABQADAAQABQAGAAIAAgAGAAAAAAAGAAUABQAHAAAAAAAHAAQABAAHAAUA"),
+"name": "colormap",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAD//wAAAAAAAAAAAAAAAP//AAAAAAAA//8AAP//AAAAAAAA//8AAP///////wAA/////wAAAAAAAP////8AAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_w8b8c"]
+resource_name = "figurine_head"
+_surfaces = [{
+"aabb": AABB(-0.15, 0, -0.15, 0.3, 0.3, 0.3),
+"attribute_data": PackedByteArray("/7cyk/+3zKz/t8ys/7cyk/+3zKz/t8ys/7cyk/+3MpP/tzKT/7fMrP+3zKz/tzKT/7cyk/+3MpP/t8ys/7fMrP+3zKz/t8ys/7fMrP+3zKz/tzKT/7cyk/+3MpP/tzKT"),
+"format": 34896613399,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAgADAAAABAAFAAYABgAHAAQACAAJAAoACgALAAgADAANAA4ADgAPAAwAEAARABIAEgATABAAFAAVABYAFgAXABQA"),
+"material": SubResource("StandardMaterial3D_7h4er"),
+"name": "colormap",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAD//wAA//8AAAAAAAD/////AAAAAP///////wAA//8AAAAA////vwAAAAAAAP+/AAD//wAA/78AAP//////v////////wCA//8AAP//AIAAAAAA//8AgAAA/////wCA/////////7//////AAD/v///AAAAAP+///8AAP///7///wAA////v///AAAAAP+/AAAAAAAA/78AAAAA////vwAA//8AAP///////wAA/////////////wAA/////////3////9/////f////3////9/////f////3////9/////f////3////9/////f////38AAP9/AAD/fwAA/38AAAAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_8ckh8")
+
+[sub_resource type="Animation" id="Animation_qhqgy"]
+resource_name = "emote-no"
+length = 0.6666667
+tracks/0/type = "rotation_3d"
+tracks/0/imported = true
+tracks/0/enabled = true
+tracks/0/path = NodePath("figurine/root/torso")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, 0.0045378413, 0, 0, -0.99998975, 0.06666667, 1, 0.015358296, 0, 0, -0.99988204, 0.1, 1, 0.028270569, 0, 0, -0.99960035, 0.13333334, 1, 0.03908542, 0, 0, -0.99923587, 0.16666667, 1, 0.043619387, 0, 0, -0.99904823, 0.2, 1, 0.04048057, 0, 0, -0.9991803, 0.23333333, 1, 0.032457426, 0, 0, -0.99947315, 0.26666668, 1, 0.021640388, 0, 0, -0.9997658, 0.3, 1, 0.010122735, 0, 0, -0.99994886, 0.33333334, 1, 9.313226e-10, 0, 0, -1, 0.36666667, 1, -0.010122738, 0, 0, -0.9999488, 0.4, 1, -0.021640394, 0, 0, -0.9997658, 0.43333334, 1, -0.032457422, 0, 0, -0.9994731, 0.46666667, 1, -0.040480576, 0, 0, -0.9991804, 0.5, 1, -0.04361939, 0, 0, -0.99904823, 0.53333336, 1, -0.03908541, 0, 0, -0.99923587, 0.56666666, 1, -0.028270572, 0, 0, -0.99960035, 0.6, 1, -0.015358288, 0, 0, -0.99988204, 0.6333333, 1, -0.007679378, 0, 0, -0.99997056, 0.6666667, 1, 0, 0, 0, -1)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = true
+tracks/1/enabled = true
+tracks/1/path = NodePath("figurine/root/torso/arm-right")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, -0.0045378413, 0, 0, -0.99998975, 0.06666667, 1, -0.015358296, 0, 0, -0.99988204, 0.1, 1, -0.028270569, 0, 0, -0.99960035, 0.13333334, 1, -0.03908542, 0, 0, -0.99923587, 0.16666667, 1, -0.043619387, 0, 0, -0.99904823, 0.2, 1, -0.04048057, 0, 0, -0.9991803, 0.23333333, 1, -0.032457426, 0, 0, -0.99947315, 0.26666668, 1, -0.021640388, 0, 0, -0.9997658, 0.3, 1, -0.010122735, 0, 0, -0.99994886, 0.33333334, 1, -9.313226e-10, 0, 0, -1, 0.36666667, 1, 0.010122738, 0, 0, -0.9999488, 0.4, 1, 0.021640394, 0, 0, -0.9997658, 0.43333334, 1, 0.032457422, 0, 0, -0.9994731, 0.46666667, 1, 0.040480576, 0, 0, -0.9991804, 0.5, 1, 0.04361939, 0, 0, -0.99904823, 0.53333336, 1, 0.03908541, 0, 0, -0.99923587, 0.56666666, 1, 0.028270572, 0, 0, -0.99960035, 0.6, 1, 0.015358288, 0, 0, -0.99988204, 0.6333333, 1, 0.007679378, 0, 0, -0.99997056, 0.6666667, 1, 0, 0, 0, -1)
+tracks/2/type = "rotation_3d"
+tracks/2/imported = true
+tracks/2/enabled = true
+tracks/2/path = NodePath("figurine/root/torso/arm-left")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, -0.0045378413, 0, 0, -0.99998975, 0.06666667, 1, -0.015358296, 0, 0, -0.99988204, 0.1, 1, -0.028270569, 0, 0, -0.99960035, 0.13333334, 1, -0.03908542, 0, 0, -0.99923587, 0.16666667, 1, -0.043619387, 0, 0, -0.99904823, 0.2, 1, -0.04048057, 0, 0, -0.9991803, 0.23333333, 1, -0.032457426, 0, 0, -0.99947315, 0.26666668, 1, -0.021640388, 0, 0, -0.9997658, 0.3, 1, -0.010122735, 0, 0, -0.99994886, 0.33333334, 1, -9.313226e-10, 0, 0, -1, 0.36666667, 1, 0.010122738, 0, 0, -0.9999488, 0.4, 1, 0.021640394, 0, 0, -0.9997658, 0.43333334, 1, 0.032457422, 0, 0, -0.9994731, 0.46666667, 1, 0.040480576, 0, 0, -0.9991804, 0.5, 1, 0.04361939, 0, 0, -0.99904823, 0.53333336, 1, 0.03908541, 0, 0, -0.99923587, 0.56666666, 1, 0.028270572, 0, 0, -0.99960035, 0.6, 1, 0.015358288, 0, 0, -0.99988204, 0.6333333, 1, 0.007679378, 0, 0, -0.99997056, 0.6666667, 1, 0, 0, 0, -1)
+tracks/3/type = "rotation_3d"
+tracks/3/imported = true
+tracks/3/enabled = true
+tracks/3/path = NodePath("figurine/root/torso/head")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, 0, -0.027223775, 0, -0.9996294, 0.06666667, 1, 0, -0.09202302, 0, -0.9957569, 0.1, 1, 0, -0.16883345, 0, -0.98564464, 0.13333334, 1, 0, -0.23242699, 0, -0.9726139, 0.16666667, 1, 0, -0.25881904, 0, -0.9659258, 0.2, 1, 0, -0.24056686, 0, -0.9706326, 0.23333333, 1, 0, -0.1935495, 0, -0.98109055, 0.26666668, 1, 0, -0.12948789, 0, -0.991581, 0.3, 1, 0, -0.060700107, 0, -0.9981561, 0.33333334, 1, 0, -5.5879354e-09, 0, -1, 0.36666667, 1, 0, 0.06070013, 0, -0.9981561, 0.4, 1, 0, 0.12948792, 0, -0.9915811, 0.43333334, 1, 0, 0.19354947, 0, -0.98109055, 0.46666667, 1, 0, 0.24056691, 0, -0.9706326, 0.5, 1, 0, 0.25881904, 0, -0.9659258, 0.53333336, 1, 0, 0.23242693, 0, -0.9726139, 0.56666666, 1, 0, 0.16883343, 0, -0.98564464, 0.6, 1, 0, 0.092022926, 0, -0.9957569, 0.6333333, 1, 0, 0.04606039, 0, -0.9989387, 0.6666667, 1, 0, 0, 0, -1)
+tracks/4/type = "position_3d"
+tracks/4/imported = true
+tracks/4/enabled = true
+tracks/4/path = NodePath("figurine/root")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = PackedFloat32Array(0, 1, 0, 0, 0)
+tracks/5/type = "rotation_3d"
+tracks/5/imported = true
+tracks/5/enabled = true
+tracks/5/path = NodePath("figurine/root")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/6/type = "rotation_3d"
+tracks/6/imported = true
+tracks/6/enabled = true
+tracks/6/path = NodePath("figurine/root/leg-left")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/7/type = "rotation_3d"
+tracks/7/imported = true
+tracks/7/enabled = true
+tracks/7/path = NodePath("figurine/root/leg-right")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+
+[sub_resource type="Animation" id="Animation_dqkch"]
+resource_name = "emote-yes"
+length = 0.6666667
+tracks/0/type = "rotation_3d"
+tracks/0/imported = true
+tracks/0/enabled = true
+tracks/0/path = NodePath("figurine/root/torso/head")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, 0.0136131495, 0, 0, -0.9999074, 0.06666667, 1, 0.046060394, 0, 0, -0.9989387, 0.1, 1, 0.08472133, 0, 0, -0.99640477, 0.13333334, 1, 0.11701742, 0, 0, -0.99312985, 0.16666667, 1, 0.1305262, 0, 0, -0.99144495, 0.2, 1, 0.12117638, 0, 0, -0.992631, 0.23333333, 1, 0.0972355, 0, 0, -0.99526143, 0.26666668, 1, 0.06488065, 0, 0, -0.9978931, 0.3, 1, 0.030364066, 0, 0, -0.9995389, 0.33333334, 1, 5.5879354e-09, 0, 0, -1, 0.36666667, 1, -0.030364068, 0, 0, -0.99953896, 0.4, 1, -0.064880654, 0, 0, -0.9978931, 0.43333334, 1, -0.09723551, 0, 0, -0.99526143, 0.46666667, 1, -0.1211764, 0, 0, -0.9926311, 0.5, 1, -0.1305262, 0, 0, -0.9914449, 0.53333336, 1, -0.11701739, 0, 0, -0.99312985, 0.56666666, 1, -0.08472132, 0, 0, -0.99640477, 0.6, 1, -0.046060354, 0, 0, -0.9989387, 0.6333333, 1, -0.02303631, 0, 0, -0.99973464, 0.6666667, 1, 0, 0, 0, -1)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = true
+tracks/1/enabled = true
+tracks/1/path = NodePath("figurine/root/torso")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, 0.0045378413, 0, 0, -0.99998975, 0.06666667, 1, 0.015358296, 0, 0, -0.99988204, 0.1, 1, 0.028270569, 0, 0, -0.99960035, 0.13333334, 1, 0.03908542, 0, 0, -0.99923587, 0.16666667, 1, 0.043619387, 0, 0, -0.99904823, 0.2, 1, 0.04048057, 0, 0, -0.9991803, 0.23333333, 1, 0.032457426, 0, 0, -0.99947315, 0.26666668, 1, 0.021640388, 0, 0, -0.9997658, 0.3, 1, 0.010122735, 0, 0, -0.99994886, 0.33333334, 1, 9.313226e-10, 0, 0, -1, 0.36666667, 1, -0.010122738, 0, 0, -0.9999488, 0.4, 1, -0.021640394, 0, 0, -0.9997658, 0.43333334, 1, -0.032457422, 0, 0, -0.9994731, 0.46666667, 1, -0.040480576, 0, 0, -0.9991804, 0.5, 1, -0.04361939, 0, 0, -0.99904823, 0.53333336, 1, -0.03908541, 0, 0, -0.99923587, 0.56666666, 1, -0.028270572, 0, 0, -0.99960035, 0.6, 1, -0.015358288, 0, 0, -0.99988204, 0.6333333, 1, -0.007679378, 0, 0, -0.99997056, 0.6666667, 1, 0, 0, 0, -1)
+tracks/2/type = "rotation_3d"
+tracks/2/imported = true
+tracks/2/enabled = true
+tracks/2/path = NodePath("figurine/root/torso/arm-right")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, -0.0045378413, 0, 0, -0.99998975, 0.06666667, 1, -0.015358296, 0, 0, -0.99988204, 0.1, 1, -0.028270569, 0, 0, -0.99960035, 0.13333334, 1, -0.03908542, 0, 0, -0.99923587, 0.16666667, 1, -0.043619387, 0, 0, -0.99904823, 0.2, 1, -0.04048057, 0, 0, -0.9991803, 0.23333333, 1, -0.032457426, 0, 0, -0.99947315, 0.26666668, 1, -0.021640388, 0, 0, -0.9997658, 0.3, 1, -0.010122735, 0, 0, -0.99994886, 0.33333334, 1, -9.313226e-10, 0, 0, -1, 0.36666667, 1, 0.010122738, 0, 0, -0.9999488, 0.4, 1, 0.021640394, 0, 0, -0.9997658, 0.43333334, 1, 0.032457422, 0, 0, -0.9994731, 0.46666667, 1, 0.040480576, 0, 0, -0.9991804, 0.5, 1, 0.04361939, 0, 0, -0.99904823, 0.53333336, 1, 0.03908541, 0, 0, -0.99923587, 0.56666666, 1, 0.028270572, 0, 0, -0.99960035, 0.6, 1, 0.015358288, 0, 0, -0.99988204, 0.6333333, 1, 0.007679378, 0, 0, -0.99997056, 0.6666667, 1, 0, 0, 0, -1)
+tracks/3/type = "rotation_3d"
+tracks/3/imported = true
+tracks/3/enabled = true
+tracks/3/path = NodePath("figurine/root/torso/arm-left")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, -0.0045378413, 0, 0, -0.99998975, 0.06666667, 1, -0.015358296, 0, 0, -0.99988204, 0.1, 1, -0.028270569, 0, 0, -0.99960035, 0.13333334, 1, -0.03908542, 0, 0, -0.99923587, 0.16666667, 1, -0.043619387, 0, 0, -0.99904823, 0.2, 1, -0.04048057, 0, 0, -0.9991803, 0.23333333, 1, -0.032457426, 0, 0, -0.99947315, 0.26666668, 1, -0.021640388, 0, 0, -0.9997658, 0.3, 1, -0.010122735, 0, 0, -0.99994886, 0.33333334, 1, -9.313226e-10, 0, 0, -1, 0.36666667, 1, 0.010122738, 0, 0, -0.9999488, 0.4, 1, 0.021640394, 0, 0, -0.9997658, 0.43333334, 1, 0.032457422, 0, 0, -0.9994731, 0.46666667, 1, 0.040480576, 0, 0, -0.9991804, 0.5, 1, 0.04361939, 0, 0, -0.99904823, 0.53333336, 1, 0.03908541, 0, 0, -0.99923587, 0.56666666, 1, 0.028270572, 0, 0, -0.99960035, 0.6, 1, 0.015358288, 0, 0, -0.99988204, 0.6333333, 1, 0.007679378, 0, 0, -0.99997056, 0.6666667, 1, 0, 0, 0, -1)
+tracks/4/type = "position_3d"
+tracks/4/imported = true
+tracks/4/enabled = true
+tracks/4/path = NodePath("figurine/root")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = PackedFloat32Array(0, 1, 0, 0, 0)
+tracks/5/type = "rotation_3d"
+tracks/5/imported = true
+tracks/5/enabled = true
+tracks/5/path = NodePath("figurine/root")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/6/type = "rotation_3d"
+tracks/6/imported = true
+tracks/6/enabled = true
+tracks/6/path = NodePath("figurine/root/leg-left")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/7/type = "rotation_3d"
+tracks/7/imported = true
+tracks/7/enabled = true
+tracks/7/path = NodePath("figurine/root/leg-right")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+
+[sub_resource type="Animation" id="Animation_qlg0r"]
+resource_name = "holding-both"
+length = 0.16666667
+tracks/0/type = "rotation_3d"
+tracks/0/imported = true
+tracks/0/enabled = true
+tracks/0/path = NodePath("figurine/root/torso/arm-left")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0.7071068, 0, 0, -0.7071068)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = true
+tracks/1/enabled = true
+tracks/1/path = NodePath("figurine/root/torso/arm-right")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 0.7071068, 0, 0, -0.7071068)
+tracks/2/type = "position_3d"
+tracks/2/imported = true
+tracks/2/enabled = true
+tracks/2/path = NodePath("figurine/root")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0, 1, 0, 0, 0)
+tracks/3/type = "rotation_3d"
+tracks/3/imported = true
+tracks/3/enabled = true
+tracks/3/path = NodePath("figurine/root")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/4/type = "rotation_3d"
+tracks/4/imported = true
+tracks/4/enabled = true
+tracks/4/path = NodePath("figurine/root/leg-left")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/5/type = "rotation_3d"
+tracks/5/imported = true
+tracks/5/enabled = true
+tracks/5/path = NodePath("figurine/root/leg-right")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/6/type = "rotation_3d"
+tracks/6/imported = true
+tracks/6/enabled = true
+tracks/6/path = NodePath("figurine/root/torso")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/7/type = "rotation_3d"
+tracks/7/imported = true
+tracks/7/enabled = true
+tracks/7/path = NodePath("figurine/root/torso/head")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+
+[sub_resource type="Animation" id="Animation_tuyoq"]
+resource_name = "holding-left"
+length = 0.16666667
+tracks/0/type = "rotation_3d"
+tracks/0/imported = true
+tracks/0/enabled = true
+tracks/0/path = NodePath("figurine/root/torso/arm-left")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0.7071068, 0, 0, -0.7071068)
+tracks/1/type = "position_3d"
+tracks/1/imported = true
+tracks/1/enabled = true
+tracks/1/path = NodePath("figurine/root")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 0, 0, 0)
+tracks/2/type = "rotation_3d"
+tracks/2/imported = true
+tracks/2/enabled = true
+tracks/2/path = NodePath("figurine/root")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/3/type = "rotation_3d"
+tracks/3/imported = true
+tracks/3/enabled = true
+tracks/3/path = NodePath("figurine/root/leg-left")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/4/type = "rotation_3d"
+tracks/4/imported = true
+tracks/4/enabled = true
+tracks/4/path = NodePath("figurine/root/leg-right")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/5/type = "rotation_3d"
+tracks/5/imported = true
+tracks/5/enabled = true
+tracks/5/path = NodePath("figurine/root/torso")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/6/type = "rotation_3d"
+tracks/6/imported = true
+tracks/6/enabled = true
+tracks/6/path = NodePath("figurine/root/torso/arm-right")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/7/type = "rotation_3d"
+tracks/7/imported = true
+tracks/7/enabled = true
+tracks/7/path = NodePath("figurine/root/torso/head")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+
+[sub_resource type="Animation" id="Animation_fjrip"]
+resource_name = "holding-right"
+length = 0.16666667
+tracks/0/type = "rotation_3d"
+tracks/0/imported = true
+tracks/0/enabled = true
+tracks/0/path = NodePath("figurine/root/torso/arm-right")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0.7071068, 0, 0, -0.7071068)
+tracks/1/type = "position_3d"
+tracks/1/imported = true
+tracks/1/enabled = true
+tracks/1/path = NodePath("figurine/root")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 0, 0, 0)
+tracks/2/type = "rotation_3d"
+tracks/2/imported = true
+tracks/2/enabled = true
+tracks/2/path = NodePath("figurine/root")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/3/type = "rotation_3d"
+tracks/3/imported = true
+tracks/3/enabled = true
+tracks/3/path = NodePath("figurine/root/leg-left")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/4/type = "rotation_3d"
+tracks/4/imported = true
+tracks/4/enabled = true
+tracks/4/path = NodePath("figurine/root/leg-right")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/5/type = "rotation_3d"
+tracks/5/imported = true
+tracks/5/enabled = true
+tracks/5/path = NodePath("figurine/root/torso")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/6/type = "rotation_3d"
+tracks/6/imported = true
+tracks/6/enabled = true
+tracks/6/path = NodePath("figurine/root/torso/arm-left")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/7/type = "rotation_3d"
+tracks/7/imported = true
+tracks/7/enabled = true
+tracks/7/path = NodePath("figurine/root/torso/head")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+
+[sub_resource type="Animation" id="Animation_smehm"]
+resource_name = "interact-left"
+length = 0.6666667
+tracks/0/type = "rotation_3d"
+tracks/0/imported = true
+tracks/0/enabled = true
+tracks/0/path = NodePath("figurine/root/torso")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, -0.046060394, 0, 0, -0.99893874, 0.06666667, 1, -0.11701742, 0, 0, -0.99312985, 0.1, 1, -0.1305262, 0, 0, -0.99144495, 0.5, 1, -0.13052621, 0, 0, -0.9914449, 0.53333336, 1, -0.11701739, 0, 0, -0.99312985, 0.56666666, 1, -0.08472132, 0, 0, -0.99640477, 0.6, 1, -0.046060354, 0, 0, -0.9989387, 0.6333333, 1, -0.02303631, 0, 0, -0.99973464, 0.6666667, 1, 0, 0, 0, -1)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = true
+tracks/1/enabled = true
+tracks/1/path = NodePath("figurine/root/torso/head")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, 0.025948048, 0, 0, -0.9996633, 0.06666667, 1, 0.07929608, 0, 0, -0.99685115, 0.1, 1, 0.12333386, 0, 0, -0.99236524, 0.13333334, 1, 0.1305262, 0, 0, -0.9914449, 0.4, 1, 0.1305262, 0, 0, -0.9914449, 0.43333334, 1, 0.12887251, 0, 0, -0.9916612, 0.46666667, 1, 0.117017396, 0, 0, -0.99312985, 0.5, 1, 0.09681088, 0, 0, -0.9953028, 0.53333336, 1, 0.071922965, 0, 0, -0.9974102, 0.56666666, 1, 0.046060394, 0, 0, -0.9989387, 0.6, 1, 0.022958755, 0, 0, -0.9997364, 0.6333333, 1, 0.011480145, 0, 0, -0.9999342, 0.6666667, 1, 0, 0, 0, -1)
+tracks/2/type = "rotation_3d"
+tracks/2/imported = true
+tracks/2/enabled = true
+tracks/2/path = NodePath("figurine/root/torso/arm-left")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, 0.09515081, 0, 0, -0.9954629, 0.06666667, 1, 0.31697363, 0, 0, -0.94843435, 0.1, 1, 0.5594823, 0, 0, -0.82884234, 0.13333334, 1, 0.73182964, 0, 0, -0.6814876, 0.16666667, 1, 0.7933534, 0, 0, -0.6087615, 0.23333333, 1, 0.7933534, 0, 0, -0.6087615, 0.26666668, 1, 0.78499264, 0, 0, -0.6195051, 0.3, 1, 0.73892593, 0, 0, -0.6737867, 0.33333334, 1, 0.7071068, 0, 0, -0.7071068, 0.4, 1, 0.7071068, 0, 0, -0.7071068, 0.43333334, 1, 0.6999958, 0, 0, -0.71414703, 0.46666667, 1, 0.647056, 0, 0, -0.7624425, 0.5, 1, 0.549509, 0, 0, -0.83548784, 0.53333336, 1, 0.4186068, 0, 0, -0.9081676, 0.56666666, 1, 0.27295202, 0, 0, -0.96202767, 0.6, 1, 0.1373292, 0, 0, -0.99052554, 0.6333333, 1, 0.06882788, 0, 0, -0.9976286, 0.6666667, 1, 0, 0, 0, -1)
+tracks/3/type = "rotation_3d"
+tracks/3/imported = true
+tracks/3/enabled = true
+tracks/3/path = NodePath("figurine/root/torso/arm-right")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, -0.0136131495, 0, 0, -0.9999074, 0.06666667, 1, -0.046060394, 0, 0, -0.9989387, 0.1, 1, -0.08472133, 0, 0, -0.99640477, 0.13333334, 1, -0.11701742, 0, 0, -0.99312985, 0.16666667, 1, -0.1305262, 0, 0, -0.9914449, 0.4, 1, -0.1305262, 0, 0, -0.9914449, 0.43333334, 1, -0.12887251, 0, 0, -0.9916612, 0.46666667, 1, -0.117017396, 0, 0, -0.99312985, 0.5, 1, -0.09681088, 0, 0, -0.9953028, 0.53333336, 1, -0.071922965, 0, 0, -0.9974102, 0.56666666, 1, -0.046060394, 0, 0, -0.9989387, 0.6, 1, -0.022958755, 0, 0, -0.9997364, 0.6333333, 1, -0.011480145, 0, 0, -0.9999342, 0.6666667, 1, 0, 0, 0, -1)
+tracks/4/type = "position_3d"
+tracks/4/imported = true
+tracks/4/enabled = true
+tracks/4/path = NodePath("figurine/root")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = PackedFloat32Array(0, 1, 0, 0, 0)
+tracks/5/type = "rotation_3d"
+tracks/5/imported = true
+tracks/5/enabled = true
+tracks/5/path = NodePath("figurine/root")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/6/type = "rotation_3d"
+tracks/6/imported = true
+tracks/6/enabled = true
+tracks/6/path = NodePath("figurine/root/leg-left")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/7/type = "rotation_3d"
+tracks/7/imported = true
+tracks/7/enabled = true
+tracks/7/path = NodePath("figurine/root/leg-right")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+
+[sub_resource type="Animation" id="Animation_ur7pv"]
+resource_name = "interact-right"
+length = 0.6666667
+tracks/0/type = "rotation_3d"
+tracks/0/imported = true
+tracks/0/enabled = true
+tracks/0/path = NodePath("figurine/root/torso")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, -0.046060394, 0, 0, -0.99893874, 0.06666667, 1, -0.11701742, 0, 0, -0.99312985, 0.1, 1, -0.1305262, 0, 0, -0.99144495, 0.5, 1, -0.13052621, 0, 0, -0.9914449, 0.53333336, 1, -0.11701739, 0, 0, -0.99312985, 0.56666666, 1, -0.08472132, 0, 0, -0.99640477, 0.6, 1, -0.046060354, 0, 0, -0.9989387, 0.6333333, 1, -0.02303631, 0, 0, -0.99973464, 0.6666667, 1, 0, 0, 0, -1)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = true
+tracks/1/enabled = true
+tracks/1/path = NodePath("figurine/root/torso/head")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, 0.025948048, 0, 0, -0.9996633, 0.06666667, 1, 0.07929608, 0, 0, -0.99685115, 0.1, 1, 0.12333386, 0, 0, -0.99236524, 0.13333334, 1, 0.1305262, 0, 0, -0.9914449, 0.4, 1, 0.1305262, 0, 0, -0.9914449, 0.43333334, 1, 0.12887251, 0, 0, -0.9916612, 0.46666667, 1, 0.117017396, 0, 0, -0.99312985, 0.5, 1, 0.09681088, 0, 0, -0.9953028, 0.53333336, 1, 0.071922965, 0, 0, -0.9974102, 0.56666666, 1, 0.046060394, 0, 0, -0.9989387, 0.6, 1, 0.022958755, 0, 0, -0.9997364, 0.6333333, 1, 0.011480145, 0, 0, -0.9999342, 0.6666667, 1, 0, 0, 0, -1)
+tracks/2/type = "rotation_3d"
+tracks/2/imported = true
+tracks/2/enabled = true
+tracks/2/path = NodePath("figurine/root/torso/arm-left")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, -0.0136131495, 0, 0, -0.9999074, 0.06666667, 1, -0.046060394, 0, 0, -0.9989387, 0.1, 1, -0.08472133, 0, 0, -0.99640477, 0.13333334, 1, -0.11701742, 0, 0, -0.99312985, 0.16666667, 1, -0.1305262, 0, 0, -0.9914449, 0.4, 1, -0.1305262, 0, 0, -0.9914449, 0.43333334, 1, -0.12887251, 0, 0, -0.9916612, 0.46666667, 1, -0.117017396, 0, 0, -0.99312985, 0.5, 1, -0.09681088, 0, 0, -0.9953028, 0.53333336, 1, -0.071922965, 0, 0, -0.9974102, 0.56666666, 1, -0.046060394, 0, 0, -0.9989387, 0.6, 1, -0.022958755, 0, 0, -0.9997364, 0.6333333, 1, -0.011480145, 0, 0, -0.9999342, 0.6666667, 1, 0, 0, 0, -1)
+tracks/3/type = "rotation_3d"
+tracks/3/imported = true
+tracks/3/enabled = true
+tracks/3/path = NodePath("figurine/root/torso/arm-right")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, 0.09515081, 0, 0, -0.9954629, 0.06666667, 1, 0.31697363, 0, 0, -0.94843435, 0.1, 1, 0.5594823, 0, 0, -0.82884234, 0.13333334, 1, 0.73182964, 0, 0, -0.6814876, 0.16666667, 1, 0.7933534, 0, 0, -0.6087615, 0.23333333, 1, 0.7933534, 0, 0, -0.6087615, 0.26666668, 1, 0.78499264, 0, 0, -0.6195051, 0.3, 1, 0.73892593, 0, 0, -0.6737867, 0.33333334, 1, 0.7071068, 0, 0, -0.7071068, 0.4, 1, 0.7071068, 0, 0, -0.7071068, 0.43333334, 1, 0.6999958, 0, 0, -0.71414703, 0.46666667, 1, 0.647056, 0, 0, -0.7624425, 0.5, 1, 0.549509, 0, 0, -0.83548784, 0.53333336, 1, 0.4186068, 0, 0, -0.9081676, 0.56666666, 1, 0.27295202, 0, 0, -0.96202767, 0.6, 1, 0.1373292, 0, 0, -0.99052554, 0.6333333, 1, 0.06882788, 0, 0, -0.9976286, 0.6666667, 1, 0, 0, 0, -1)
+tracks/4/type = "position_3d"
+tracks/4/imported = true
+tracks/4/enabled = true
+tracks/4/path = NodePath("figurine/root")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = PackedFloat32Array(0, 1, 0, 0, 0)
+tracks/5/type = "rotation_3d"
+tracks/5/imported = true
+tracks/5/enabled = true
+tracks/5/path = NodePath("figurine/root")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/6/type = "rotation_3d"
+tracks/6/imported = true
+tracks/6/enabled = true
+tracks/6/path = NodePath("figurine/root/leg-left")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/7/type = "rotation_3d"
+tracks/7/imported = true
+tracks/7/enabled = true
+tracks/7/path = NodePath("figurine/root/leg-right")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+
+[sub_resource type="Animation" id="Animation_y4r1p"]
+resource_name = "pick-up"
+length = 0.33333334
+tracks/0/type = "rotation_3d"
+tracks/0/imported = true
+tracks/0/enabled = true
+tracks/0/path = NodePath("figurine/root/torso")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, -0.05442737, 0, 0, -0.99851775, 0.06666667, 1, -0.1832651, 0, 0, -0.9830636, 0.1, 1, -0.33281955, 0, 0, -0.9429906, 0.13333334, 1, -0.45212343, 0, 0, -0.89195544, 0.2, 1, -0.45212343, 0, 0, -0.89195544, 0.23333333, 1, -0.3328196, 0, 0, -0.9429906, 0.26666668, 1, -0.18326506, 0, 0, -0.9830636, 0.3, 1, -0.09202301, 0, 0, -0.995757, 0.33333334, 1, 0, 0, 0, -1)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = true
+tracks/1/enabled = true
+tracks/1/path = NodePath("figurine/root/torso/arm-left")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, 0.08159062, 0, 0, -0.99666595, 0.06666667, 1, 0.27295196, 0, 0, -0.96202767, 0.1, 1, 0.48725012, 0, 0, -0.8732625, 0.13333334, 1, 0.647056, 0, 0, -0.7624425, 0.16666667, 1, 0.7071068, 0, 0, -0.7071068, 0.2, 1, 0.69741535, 0, 0, -0.71666723, 0.23333333, 1, 0.67378676, 0, 0, -0.73892593, 0.26666668, 1, 0.6446575, 0, 0, -0.76447153, 0.33333334, 1, 0.6087615, 0, 0, -0.7933534)
+tracks/2/type = "rotation_3d"
+tracks/2/imported = true
+tracks/2/enabled = true
+tracks/2/path = NodePath("figurine/root/torso/arm-right")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, 0.08159062, 0, 0, -0.99666595, 0.06666667, 1, 0.27295196, 0, 0, -0.96202767, 0.1, 1, 0.48725012, 0, 0, -0.8732625, 0.13333334, 1, 0.647056, 0, 0, -0.7624425, 0.16666667, 1, 0.7071068, 0, 0, -0.7071068, 0.2, 1, 0.69741535, 0, 0, -0.71666723, 0.23333333, 1, 0.67378676, 0, 0, -0.73892593, 0.26666668, 1, 0.6446575, 0, 0, -0.76447153, 0.33333334, 1, 0.6087615, 0, 0, -0.7933534)
+tracks/3/type = "rotation_3d"
+tracks/3/imported = true
+tracks/3/enabled = true
+tracks/3/path = NodePath("figurine/root/torso/head")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, -0.025948048, 0, 0, -0.9996633, 0.06666667, 1, -0.07929608, 0, 0, -0.99685115, 0.1, 1, -0.12333386, 0, 0, -0.99236524, 0.13333334, 1, -0.1305262, 0, 0, -0.9914449, 0.33333334, 1, -0.1305262, 0, 0, -0.9914449)
+tracks/4/type = "position_3d"
+tracks/4/imported = true
+tracks/4/enabled = true
+tracks/4/path = NodePath("figurine/root")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = PackedFloat32Array(0, 1, 0, 0, 0)
+tracks/5/type = "rotation_3d"
+tracks/5/imported = true
+tracks/5/enabled = true
+tracks/5/path = NodePath("figurine/root")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/6/type = "rotation_3d"
+tracks/6/imported = true
+tracks/6/enabled = true
+tracks/6/path = NodePath("figurine/root/leg-left")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/7/type = "rotation_3d"
+tracks/7/imported = true
+tracks/7/enabled = true
+tracks/7/path = NodePath("figurine/root/leg-right")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+
+[sub_resource type="Animation" id="Animation_d2wvv"]
+resource_name = "sprint"
+length = 0.5
+tracks/0/type = "position_3d"
+tracks/0/imported = true
+tracks/0/enabled = true
+tracks/0/path = NodePath("figurine/root")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0, 0, 0, 0.033333335, 1, 0, 0.046875, 0, 0.1, 1, 0, 0.253125, 0, 0.13333334, 1, 0, 0.3, 0, 0.16666667, 1, 0, 0.2405248, 0, 0.2, 1, 0, 0.11807579, 0, 0.23333333, 1, 0, 0.016618073, 0, 0.26666668, 1, 0, 0.016618103, 0, 0.3, 1, 0, 0.11807583, 0, 0.33333334, 1, 0, 0.24052481, 0, 0.36666667, 1, 0, 0.3, 0, 0.4, 1, 0, 0.25312498, 0, 0.43333334, 1, 0, 0.14999998, 0, 0.5, 1, 0, 0, 0)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = true
+tracks/1/enabled = true
+tracks/1/path = NodePath("figurine/root")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/2/type = "rotation_3d"
+tracks/2/imported = true
+tracks/2/enabled = true
+tracks/2/path = NodePath("figurine/root/leg-left")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, 0.12241067, 0, 0, -0.99247956, 0.1, 1, 0.6152316, 0, 0, -0.7883465, 0.13333334, 1, 0.7071068, 0, 0, -0.7071068, 0.16666667, 1, 0.62527835, 0, 0, -0.7804019, 0.2, 1, 0.406876, 0, 0, -0.9134834, 0.23333333, 1, 0.12560588, 0, 0, -0.9920803, 0.26666668, 1, -0.12560596, 0, 0, -0.9920803, 0.3, 1, -0.4068762, 0, 0, -0.9134833, 0.33333334, 1, -0.6252784, 0, 0, -0.78040177, 0.36666667, 1, -0.7071068, 0, 0, -0.7071068, 0.4, 1, -0.6152316, 0, 0, -0.7883465, 0.43333334, 1, -0.38268343, 0, 0, -0.92387956, 0.46666667, 1, -0.19509031, 0, 0, -0.98078537, 0.5, 1, 0, 0, 0, -1)
+tracks/3/type = "rotation_3d"
+tracks/3/imported = true
+tracks/3/enabled = true
+tracks/3/path = NodePath("figurine/root/leg-right")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, -0.12241067, 0, 0, -0.99247956, 0.1, 1, -0.6152316, 0, 0, -0.7883465, 0.13333334, 1, -0.7071068, 0, 0, -0.7071068, 0.16666667, 1, -0.62527835, 0, 0, -0.7804019, 0.2, 1, -0.406876, 0, 0, -0.9134834, 0.23333333, 1, -0.12560588, 0, 0, -0.9920803, 0.26666668, 1, 0.12560596, 0, 0, -0.9920803, 0.3, 1, 0.4068762, 0, 0, -0.9134833, 0.33333334, 1, 0.6252784, 0, 0, -0.78040177, 0.36666667, 1, 0.7071068, 0, 0, -0.7071068, 0.4, 1, 0.6152316, 0, 0, -0.7883465, 0.43333334, 1, 0.38268343, 0, 0, -0.92387956, 0.46666667, 1, 0.19509031, 0, 0, -0.98078537, 0.5, 1, 0, 0, 0, -1)
+tracks/4/type = "rotation_3d"
+tracks/4/imported = true
+tracks/4/enabled = true
+tracks/4/path = NodePath("figurine/root/torso")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, -0.040894743, 0, 0, -0.99916345, 0.1, 1, -0.21910124, 0, 0, -0.97570217, 0.13333334, 1, -0.25881904, 0, 0, -0.9659258, 0.16666667, 1, -0.20835964, 0, 0, -0.9780523, 0.2, 1, -0.10285832, 0, 0, -0.994696, 0.23333333, 1, -0.014501505, 0, 0, -0.99989486, 0.26666668, 1, -0.0145015195, 0, 0, -0.99989486, 0.3, 1, -0.102858394, 0, 0, -0.994696, 0.33333334, 1, -0.20835964, 0, 0, -0.9780523, 0.36666667, 1, -0.25881904, 0, 0, -0.9659259, 0.4, 1, -0.21910127, 0, 0, -0.9757022, 0.43333334, 1, -0.13052617, 0, 0, -0.9914449, 0.46666667, 1, -0.06540312, 0, 0, -0.997859, 0.5, 1, 0, 0, 0, -1)
+tracks/5/type = "rotation_3d"
+tracks/5/imported = true
+tracks/5/enabled = true
+tracks/5/path = NodePath("figurine/root/torso/head")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, 0.040894743, 0, 0, -0.99916345, 0.1, 1, 0.21910124, 0, 0, -0.97570217, 0.13333334, 1, 0.25881904, 0, 0, -0.9659258, 0.16666667, 1, 0.20835964, 0, 0, -0.9780523, 0.2, 1, 0.10285832, 0, 0, -0.994696, 0.23333333, 1, 0.014501505, 0, 0, -0.99989486, 0.26666668, 1, 0.0145015195, 0, 0, -0.99989486, 0.3, 1, 0.102858394, 0, 0, -0.994696, 0.33333334, 1, 0.20835964, 0, 0, -0.9780523, 0.36666667, 1, 0.25881904, 0, 0, -0.9659259, 0.4, 1, 0.21910127, 0, 0, -0.9757022, 0.43333334, 1, 0.13052617, 0, 0, -0.9914449, 0.46666667, 1, 0.06540312, 0, 0, -0.997859, 0.5, 1, 0, 0, 0, -1)
+tracks/6/type = "rotation_3d"
+tracks/6/imported = true
+tracks/6/enabled = true
+tracks/6/path = NodePath("figurine/root/torso/arm-right")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, 0.09895527, 0, 0, -0.9950919, 0.06666667, 1, 0.32169452, 0, 0, -0.9468435, 0.1, 1, 0.549509, 0, 0, -0.83548784, 0.13333334, 1, 0.68780744, 0, 0, -0.7258932, 0.16666667, 1, 0.6755902, 0, 0, -0.7372774, 0.2, 1, 0.45399052, 0, 0, -0.8910066, 0.23333333, 1, 0.1305263, 0, 0, -0.9914448, 0.26666668, 1, -0.10945597, 0, 0, -0.9939917, 0.3, 1, -0.33654755, 0, 0, -0.9416665, 0.33333334, 1, -0.5322927, 0, 0, -0.8465604, 0.36666667, 1, -0.6612472, 0, 0, -0.75016814, 0.4, 1, -0.7071068, 0, 0, -0.70710677, 0.43333334, 1, -0.54950887, 0, 0, -0.83548796, 0.46666667, 1, -0.2868032, 0, 0, -0.9579896, 0.5, 1, 0, 0, 0, -1)
+tracks/7/type = "rotation_3d"
+tracks/7/imported = true
+tracks/7/enabled = true
+tracks/7/path = NodePath("figurine/root/torso/arm-left")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, -0.09895527, 0, 0, -0.9950919, 0.06666667, 1, -0.32169452, 0, 0, -0.9468435, 0.1, 1, -0.549509, 0, 0, -0.83548784, 0.13333334, 1, -0.68780744, 0, 0, -0.7258932, 0.16666667, 1, -0.6755902, 0, 0, -0.7372774, 0.2, 1, -0.45399052, 0, 0, -0.8910066, 0.23333333, 1, -0.1305263, 0, 0, -0.9914448, 0.26666668, 1, 0.10945597, 0, 0, -0.9939917, 0.3, 1, 0.33654755, 0, 0, -0.9416665, 0.33333334, 1, 0.5322927, 0, 0, -0.8465604, 0.36666667, 1, 0.6612472, 0, 0, -0.75016814, 0.4, 1, 0.7071068, 0, 0, -0.70710677, 0.43333334, 1, 0.54950887, 0, 0, -0.83548796, 0.46666667, 1, 0.2868032, 0, 0, -0.9579896, 0.5, 1, 0, 0, 0, -1)
+
+[sub_resource type="Animation" id="Animation_3v2ag"]
+resource_name = "static"
+length = 0.1
+tracks/0/type = "position_3d"
+tracks/0/imported = true
+tracks/0/enabled = true
+tracks/0/path = NodePath("figurine/root")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0, 0, 0)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = true
+tracks/1/enabled = true
+tracks/1/path = NodePath("figurine/root")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1)
+tracks/2/type = "rotation_3d"
+tracks/2/imported = true
+tracks/2/enabled = true
+tracks/2/path = NodePath("figurine/root/leg-left")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1)
+tracks/3/type = "rotation_3d"
+tracks/3/imported = true
+tracks/3/enabled = true
+tracks/3/path = NodePath("figurine/root/leg-right")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1)
+tracks/4/type = "rotation_3d"
+tracks/4/imported = true
+tracks/4/enabled = true
+tracks/4/path = NodePath("figurine/root/torso")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1)
+tracks/5/type = "rotation_3d"
+tracks/5/imported = true
+tracks/5/enabled = true
+tracks/5/path = NodePath("figurine/root/torso/arm-left")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1)
+tracks/6/type = "rotation_3d"
+tracks/6/imported = true
+tracks/6/enabled = true
+tracks/6/path = NodePath("figurine/root/torso/arm-right")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1)
+tracks/7/type = "rotation_3d"
+tracks/7/imported = true
+tracks/7/enabled = true
+tracks/7/path = NodePath("figurine/root/torso/head")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1)
+
+[sub_resource type="Animation" id="Animation_jej6c"]
+resource_name = "walk"
+length = 0.6666667
+loop_mode = 1
+tracks/0/type = "position_3d"
+tracks/0/imported = true
+tracks/0/enabled = true
+tracks/0/path = NodePath("figurine/root")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0, 0, 0, 0.033333335, 1, 0, 0.015600003, 0, 0.06666667, 1, 0, 0.05280001, 0, 0.1, 1, 0, 0.097200006, 0, 0.13333334, 1, 0, 0.13440001, 0, 0.2, 1, 0, 0.13440001, 0, 0.23333333, 1, 0, 0.09720001, 0, 0.26666668, 1, 0, 0.05279999, 0, 0.3, 1, 0, 0.015599985, 0, 0.36666667, 1, 0, 0.015600003, 0, 0.4, 1, 0, 0.052800015, 0, 0.43333334, 1, 0, 0.09720001, 0, 0.46666667, 1, 0, 0.13440001, 0, 0.53333336, 1, 0, 0.13439998, 0, 0.56666666, 1, 0, 0.097200006, 0, 0.6, 1, 0, 0.052799966, 0, 0.6666667, 1, 0, 0, 0)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = true
+tracks/1/enabled = true
+tracks/1/path = NodePath("figurine/root")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/2/type = "rotation_3d"
+tracks/2/imported = true
+tracks/2/enabled = true
+tracks/2/path = NodePath("figurine/root/leg-left")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, 0.05442737, 0, 0, -0.99851775, 0.06666667, 1, 0.1832651, 0, 0, -0.9830636, 0.1, 1, 0.33281955, 0, 0, -0.9429906, 0.13333334, 1, 0.45212343, 0, 0, -0.89195544, 0.16666667, 1, 0.5, 0, 0, -0.8660254, 0.2, 1, 0.46700403, 0, 0, -0.8842552, 0.23333333, 1, 0.37977913, 0, 0, -0.92507726, 0.26666668, 1, 0.25679547, 0, 0, -0.96646583, 0.3, 1, 0.12117639, 0, 0, -0.992631, 0.33333334, 1, 2.2351742e-08, 0, 0, -1, 0.36666667, 1, -0.1211764, 0, 0, -0.9926311, 0.4, 1, -0.25679544, 0, 0, -0.96646583, 0.43333334, 1, -0.37977913, 0, 0, -0.92507726, 0.46666667, 1, -0.46700412, 0, 0, -0.88425523, 0.5, 1, -0.5, 0, 0, -0.8660254, 0.53333336, 1, -0.45212328, 0, 0, -0.89195544, 0.56666666, 1, -0.3328195, 0, 0, -0.94299066, 0.6, 1, -0.18326496, 0, 0, -0.9830636, 0.6333333, 1, -0.09202303, 0, 0, -0.995757, 0.6666667, 1, 0, 0, 0, -1)
+tracks/3/type = "rotation_3d"
+tracks/3/imported = true
+tracks/3/enabled = true
+tracks/3/path = NodePath("figurine/root/leg-right")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, -0.05442737, 0, 0, -0.99851775, 0.06666667, 1, -0.1832651, 0, 0, -0.9830636, 0.1, 1, -0.33281955, 0, 0, -0.9429906, 0.13333334, 1, -0.45212343, 0, 0, -0.89195544, 0.16666667, 1, -0.5, 0, 0, -0.8660254, 0.2, 1, -0.46700403, 0, 0, -0.8842552, 0.23333333, 1, -0.37977913, 0, 0, -0.92507726, 0.26666668, 1, -0.25679547, 0, 0, -0.96646583, 0.3, 1, -0.12117639, 0, 0, -0.992631, 0.33333334, 1, -2.2351742e-08, 0, 0, -1, 0.36666667, 1, 0.1211764, 0, 0, -0.9926311, 0.4, 1, 0.25679544, 0, 0, -0.96646583, 0.43333334, 1, 0.37977913, 0, 0, -0.92507726, 0.46666667, 1, 0.46700412, 0, 0, -0.88425523, 0.5, 1, 0.5, 0, 0, -0.8660254, 0.53333336, 1, 0.45212328, 0, 0, -0.89195544, 0.56666666, 1, 0.3328195, 0, 0, -0.94299066, 0.6, 1, 0.18326496, 0, 0, -0.9830636, 0.6333333, 1, 0.09202303, 0, 0, -0.995757, 0.6666667, 1, 0, 0, 0, -1)
+tracks/4/type = "rotation_3d"
+tracks/4/imported = true
+tracks/4/enabled = true
+tracks/4/path = NodePath("figurine/root/torso/arm-left")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, -0.038775377, 0, 0, -0.99924797, 0.06666667, 1, -0.13533133, 0, 0, -0.9908005, 0.13333334, 1, -0.37819988, 0, 0, -0.92572397, 0.16666667, 1, -0.46604353, 0, 0, -0.8847618, 0.2, 1, -0.5, 0, 0, -0.86602545, 0.23333333, 1, -0.44522133, 0, 0, -0.8954206, 0.26666668, 1, -0.30901697, 0, 0, -0.95105654, 0.3, 1, -0.14025323, 0, 0, -0.9901157, 0.33333334, 1, -2.9802322e-08, 0, 0, -1, 0.36666667, 1, 0.111276194, 0, 0, -0.99378955, 0.4, 1, 0.22684018, 0, 0, -0.9739321, 0.43333334, 1, 0.3338068, 0, 0, -0.94264156, 0.46666667, 1, 0.4208599, 0, 0, -0.90712565, 0.5, 1, 0.47886214, 0, 0, -0.8778901, 0.53333336, 1, 0.50000006, 0, 0, -0.86602545, 0.56666666, 1, 0.4275551, 0, 0, -0.9039894, 0.6, 1, 0.25881907, 0, 0, -0.9659258, 0.6333333, 1, 0.13052632, 0, 0, -0.9914448, 0.6666667, 1, 0, 0, 0, -1)
+tracks/5/type = "rotation_3d"
+tracks/5/imported = true
+tracks/5/enabled = true
+tracks/5/path = NodePath("figurine/root/torso/arm-right")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, 0.038775377, 0, 0, -0.99924797, 0.06666667, 1, 0.13533133, 0, 0, -0.9908005, 0.13333334, 1, 0.37819988, 0, 0, -0.92572397, 0.16666667, 1, 0.46604353, 0, 0, -0.8847618, 0.2, 1, 0.5, 0, 0, -0.86602545, 0.23333333, 1, 0.44522133, 0, 0, -0.8954206, 0.26666668, 1, 0.30901697, 0, 0, -0.95105654, 0.3, 1, 0.14025323, 0, 0, -0.9901157, 0.33333334, 1, 2.9802322e-08, 0, 0, -1, 0.36666667, 1, -0.111276194, 0, 0, -0.99378955, 0.4, 1, -0.22684018, 0, 0, -0.9739321, 0.43333334, 1, -0.3338068, 0, 0, -0.94264156, 0.46666667, 1, -0.4208599, 0, 0, -0.90712565, 0.5, 1, -0.47886214, 0, 0, -0.8778901, 0.53333336, 1, -0.50000006, 0, 0, -0.86602545, 0.56666666, 1, -0.4275551, 0, 0, -0.9039894, 0.6, 1, -0.25881907, 0, 0, -0.9659258, 0.6333333, 1, -0.13052632, 0, 0, -0.9914448, 0.6666667, 1, 0, 0, 0, -1)
+tracks/6/type = "rotation_3d"
+tracks/6/imported = true
+tracks/6/enabled = true
+tracks/6/path = NodePath("figurine/root/torso/head")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, 0, 0.0063607134, 0, -0.9999798, 0.06666667, 1, 0, 0.022958761, 0, -0.9997364, 0.1, 1, 0, 0.046060387, 0, -0.9989387, 0.13333334, 1, 0, 0.07192299, 0, -0.9974102, 0.16666667, 1, 0, 0.096810885, 0, -0.9953028, 0.2, 1, 0, 0.11701743, 0, -0.9931299, 0.23333333, 1, 0, 0.12887253, 0, -0.9916612, 0.26666668, 1, 0, 0.11909715, 0, -0.99288267, 0.3, 1, 0, 0.055472948, 0, -0.9984602, 0.33333334, 1, 0, 1.3038516e-08, 0, -1, 0.36666667, 1, 0, -0.02602186, 0, -0.9996614, 0.4, 1, 0, -0.0510965, 0, -0.99869376, 0.43333334, 1, 0, -0.07428254, 0, -0.99723727, 0.46666667, 1, 0, -0.0946489, 0, -0.99551076, 0.5, 1, 0, -0.111276224, 0, -0.99378955, 0.53333336, 1, 0, -0.1232551, 0, -0.9923751, 0.56666666, 1, 0, -0.12968016, 0, -0.99155587, 0.6, 1, 0, -0.11701735, 0, -0.9931299, 0.6333333, 1, 0, -0.058609474, 0, -0.998281, 0.6666667, 1, 0, 0, 0, -1)
+tracks/7/type = "rotation_3d"
+tracks/7/imported = true
+tracks/7/enabled = true
+tracks/7/path = NodePath("figurine/root/torso")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+
+[sub_resource type="Animation" id="Animation_g2els"]
+resource_name = "walk-holding-both"
+length = 0.6666667
+loop_mode = 1
+tracks/0/type = "position_3d"
+tracks/0/imported = true
+tracks/0/enabled = true
+tracks/0/path = NodePath("figurine/root")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0, 0, 0, 0.033333335, 1, 0, 0.015600003, 0, 0.06666667, 1, 0, 0.05280001, 0, 0.1, 1, 0, 0.097200006, 0, 0.13333334, 1, 0, 0.13440001, 0, 0.2, 1, 0, 0.13440001, 0, 0.23333333, 1, 0, 0.09720001, 0, 0.26666668, 1, 0, 0.05279999, 0, 0.3, 1, 0, 0.015599985, 0, 0.36666667, 1, 0, 0.015600003, 0, 0.4, 1, 0, 0.052800015, 0, 0.43333334, 1, 0, 0.09720001, 0, 0.46666667, 1, 0, 0.13440001, 0, 0.53333336, 1, 0, 0.13439998, 0, 0.56666666, 1, 0, 0.097200006, 0, 0.6, 1, 0, 0.052799966, 0, 0.6666667, 1, 0, 0, 0)
+tracks/1/type = "rotation_3d"
+tracks/1/imported = true
+tracks/1/enabled = true
+tracks/1/path = NodePath("figurine/root")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/2/type = "rotation_3d"
+tracks/2/imported = true
+tracks/2/enabled = true
+tracks/2/path = NodePath("figurine/root/leg-left")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, 0.05442737, 0, 0, -0.99851775, 0.06666667, 1, 0.1832651, 0, 0, -0.9830636, 0.1, 1, 0.33281955, 0, 0, -0.9429906, 0.13333334, 1, 0.45212343, 0, 0, -0.89195544, 0.16666667, 1, 0.5, 0, 0, -0.8660254, 0.2, 1, 0.46700403, 0, 0, -0.8842552, 0.23333333, 1, 0.37977913, 0, 0, -0.92507726, 0.26666668, 1, 0.25679547, 0, 0, -0.96646583, 0.3, 1, 0.12117639, 0, 0, -0.992631, 0.33333334, 1, 2.2351742e-08, 0, 0, -1, 0.36666667, 1, -0.1211764, 0, 0, -0.9926311, 0.4, 1, -0.25679544, 0, 0, -0.96646583, 0.43333334, 1, -0.37977913, 0, 0, -0.92507726, 0.46666667, 1, -0.46700412, 0, 0, -0.88425523, 0.5, 1, -0.5, 0, 0, -0.8660254, 0.53333336, 1, -0.45212328, 0, 0, -0.89195544, 0.56666666, 1, -0.3328195, 0, 0, -0.94299066, 0.6, 1, -0.18326496, 0, 0, -0.9830636, 0.6333333, 1, -0.09202303, 0, 0, -0.995757, 0.6666667, 1, 0, 0, 0, -1)
+tracks/3/type = "rotation_3d"
+tracks/3/imported = true
+tracks/3/enabled = true
+tracks/3/path = NodePath("figurine/root/leg-right")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, -0.05442737, 0, 0, -0.99851775, 0.06666667, 1, -0.1832651, 0, 0, -0.9830636, 0.1, 1, -0.33281955, 0, 0, -0.9429906, 0.13333334, 1, -0.45212343, 0, 0, -0.89195544, 0.16666667, 1, -0.5, 0, 0, -0.8660254, 0.2, 1, -0.46700403, 0, 0, -0.8842552, 0.23333333, 1, -0.37977913, 0, 0, -0.92507726, 0.26666668, 1, -0.25679547, 0, 0, -0.96646583, 0.3, 1, -0.12117639, 0, 0, -0.992631, 0.33333334, 1, -2.2351742e-08, 0, 0, -1, 0.36666667, 1, 0.1211764, 0, 0, -0.9926311, 0.4, 1, 0.25679544, 0, 0, -0.96646583, 0.43333334, 1, 0.37977913, 0, 0, -0.92507726, 0.46666667, 1, 0.46700412, 0, 0, -0.88425523, 0.5, 1, 0.5, 0, 0, -0.8660254, 0.53333336, 1, 0.45212328, 0, 0, -0.89195544, 0.56666666, 1, 0.3328195, 0, 0, -0.94299066, 0.6, 1, 0.18326496, 0, 0, -0.9830636, 0.6333333, 1, 0.09202303, 0, 0, -0.995757, 0.6666667, 1, 0, 0, 0, -1)
+tracks/4/type = "rotation_3d"
+tracks/4/imported = true
+tracks/4/enabled = true
+tracks/4/path = NodePath("figurine/root/torso/arm-left")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = PackedFloat32Array(0, 1, 0.7071068, 0, 0, -0.7071068)
+tracks/5/type = "rotation_3d"
+tracks/5/imported = true
+tracks/5/enabled = true
+tracks/5/path = NodePath("figurine/root/torso/arm-right")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = PackedFloat32Array(0, 1, 0.7071068, 0, 0, -0.7071068)
+tracks/6/type = "rotation_3d"
+tracks/6/imported = true
+tracks/6/enabled = true
+tracks/6/path = NodePath("figurine/root/torso/head")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = PackedFloat32Array(0, 1, 0, 0, 0, -1, 0.033333335, 1, 0, 0.0063607134, 0, -0.9999798, 0.06666667, 1, 0, 0.022958761, 0, -0.9997364, 0.1, 1, 0, 0.046060387, 0, -0.9989387, 0.13333334, 1, 0, 0.07192299, 0, -0.9974102, 0.16666667, 1, 0, 0.096810885, 0, -0.9953028, 0.2, 1, 0, 0.11701743, 0, -0.9931299, 0.23333333, 1, 0, 0.12887253, 0, -0.9916612, 0.26666668, 1, 0, 0.11909715, 0, -0.99288267, 0.3, 1, 0, 0.055472948, 0, -0.9984602, 0.33333334, 1, 0, 1.3038516e-08, 0, -1, 0.36666667, 1, 0, -0.02602186, 0, -0.9996614, 0.4, 1, 0, -0.0510965, 0, -0.99869376, 0.43333334, 1, 0, -0.07428254, 0, -0.99723727, 0.46666667, 1, 0, -0.0946489, 0, -0.99551076, 0.5, 1, 0, -0.111276224, 0, -0.99378955, 0.53333336, 1, 0, -0.1232551, 0, -0.9923751, 0.56666666, 1, 0, -0.12968016, 0, -0.99155587, 0.6, 1, 0, -0.11701735, 0, -0.9931299, 0.6333333, 1, 0, -0.058609474, 0, -0.998281, 0.6666667, 1, 0, 0, 0, -1)
+tracks/7/type = "rotation_3d"
+tracks/7/imported = true
+tracks/7/enabled = true
+tracks/7/path = NodePath("figurine/root/torso")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_f1ej7"]
+_data = {
+&"emote-no": SubResource("Animation_qhqgy"),
+&"emote-yes": SubResource("Animation_dqkch"),
+&"holding-both": SubResource("Animation_qlg0r"),
+&"holding-left": SubResource("Animation_tuyoq"),
+&"holding-right": SubResource("Animation_fjrip"),
+&"interact-left": SubResource("Animation_smehm"),
+&"interact-right": SubResource("Animation_ur7pv"),
+&"pick-up": SubResource("Animation_y4r1p"),
+&"sprint": SubResource("Animation_d2wvv"),
+&"static": SubResource("Animation_3v2ag"),
+&"walk": SubResource("Animation_jej6c"),
+&"walk-holding-both": SubResource("Animation_g2els")
+}
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_5q5h1"]
+radius = 0.25
+height = 1.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_g2els"]
+size = Vector3(0.5, 1, 0.4)
+
+[node name="Player" type="CharacterBody3D" node_paths=PackedStringArray("HandSlot")]
+collision_layer = 2
+collision_mask = 3
+script = ExtResource("1_3vyb7")
+HandSlot = NodePath("HandSlot")
+
+[node name="figurine2" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+
+[node name="figurine" type="Node3D" parent="figurine2"]
+
+[node name="root" type="Node3D" parent="figurine2/figurine"]
+
+[node name="leg-left" type="MeshInstance3D" parent="figurine2/figurine/root"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15, 0.375, 2.2352824e-09)
+mesh = SubResource("ArrayMesh_1cy7t")
+skeleton = NodePath("")
+
+[node name="leg-right" type="MeshInstance3D" parent="figurine2/figurine/root"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15, 0.45000002, -2.74181e-09)
+mesh = SubResource("ArrayMesh_4dqur")
+skeleton = NodePath("")
+
+[node name="torso" type="MeshInstance3D" parent="figurine2/figurine/root"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.375, 0)
+mesh = SubResource("ArrayMesh_y4j2k")
+skeleton = NodePath("")
+
+[node name="arm-left" type="MeshInstance3D" parent="figurine2/figurine/root/torso"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.3, 8.434471e-09)
+mesh = SubResource("ArrayMesh_474o0")
+skeleton = NodePath("")
+
+[node name="arm-right" type="MeshInstance3D" parent="figurine2/figurine/root/torso"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0.3, -4.4182364e-09)
+mesh = SubResource("ArrayMesh_41700")
+skeleton = NodePath("")
+
+[node name="head" type="MeshInstance3D" parent="figurine2/figurine/root/torso"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.375, 0)
+mesh = SubResource("ArrayMesh_w8b8c")
+skeleton = NodePath("")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="figurine2"]
+libraries = {
+&"": SubResource("AnimationLibrary_f1ej7")
+}
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("CapsuleShape3D_5q5h1")
+
+[node name="HandSlot" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0.50000006)
+
+[node name="PickupArea" type="Area3D" parent="."]
+collision_layer = 8
+collision_mask = 4
+monitorable = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="PickupArea"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.20000003)
+shape = SubResource("BoxShape3D_g2els")
